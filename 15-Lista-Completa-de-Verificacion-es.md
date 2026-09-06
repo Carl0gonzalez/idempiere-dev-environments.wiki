@@ -25,6 +25,8 @@
 - [ ] `mvn13 validate` y `mvn13 verify` revisados.
 - [ ] Eclipse existe en `eclipse/eclipse` en Linux o `eclipse/Eclipse.app` en macOS.
 - [ ] Eclipse abre `workspace-13` con Java 17.
+- [ ] **Maven > User Settings** apunta a `iDempiere13/.m2/settings.xml`.
+- [ ] Eclipse muestra `iDempiere13/.m2/repository` como repositorio local.
 - [ ] Proyectos importados desde `sources/idempiere`.
 
 ## Contribución

@@ -21,12 +21,13 @@ New users should follow these pages in order:
 6. [Clone the iDempiere Sources](06-Clone-the-iDempiere-Sources)
 7. [Maven Wrapper and Build](07-Maven-Wrapper-and-Build)
 8. [Eclipse Setup](08-Eclipse-Setup)
-9. Choose a Git workflow:
+9. [Configure Maven settings in Eclipse](08A-Configure-Maven-Settings-in-Eclipse)
+10. Choose a Git workflow:
    - [Official Repository Workflow](09-Official-Repository-Workflow)
    - [Fork Contribution Workflow](10-Fork-Contribution-Workflow)
-10. [Daily Development Workflow](11-Daily-Development-Workflow)
-11. [Diagnostics and Troubleshooting](13-Diagnostics-and-Troubleshooting)
-12. [Complete Setup Checklist](15-Complete-Setup-Checklist)
+11. [Daily Development Workflow](11-Daily-Development-Workflow)
+12. [Diagnostics and Troubleshooting](13-Diagnostics-and-Troubleshooting)
+13. [Complete Setup Checklist](15-Complete-Setup-Checklist)
 
 ## Quick start
 
@@ -63,6 +64,7 @@ eclipse-start
 ## Documentation map
 
 - [Command Reference](12-Command-Reference) describes every generated wrapper.
+- [Maven settings in Eclipse](08A-Configure-Maven-Settings-in-Eclipse) keeps m2e on the isolated settings and repository.
 - [Security and Maintenance](14-Security-and-Maintenance) identifies local-only data and safe update practices.
 - [Next Steps: Running iDempiere](16-Next-Steps-Running-iDempiere) separates environment setup from database and runtime setup.
 - [References](References) records the project and official iDempiere documentation used as context.

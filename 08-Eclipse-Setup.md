@@ -60,4 +60,4 @@ From Eclipse, verify that:
 - P2 state is under `.p2`;
 - no workspace from another iDempiere release is open.
 
-If startup fails, run `idempiere-doctor` and see [Diagnostics and Troubleshooting](13-Diagnostics-and-Troubleshooting).
+Next, point m2e to the isolated file in [Configure Maven `settings.xml` in Eclipse](08A-Configure-Maven-Settings-in-Eclipse). If startup fails, run `idempiere-doctor` and see [Diagnostics and Troubleshooting](13-Diagnostics-and-Troubleshooting).

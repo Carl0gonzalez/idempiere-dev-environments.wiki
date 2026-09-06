@@ -19,10 +19,11 @@ Está dirigida a desarrolladores que necesitan compilar, examinar o contribuir a
 6. [Clonar las fuentes](06-Clonar-las-Fuentes-de-iDempiere-es)
 7. [Maven Wrapper y compilación](07-Maven-Wrapper-y-Compilacion-es)
 8. [Configuración de Eclipse](08-Configuracion-de-Eclipse-es)
-9. Elija un flujo Git: [oficial](09-Flujo-del-Repositorio-Oficial-es) o [fork](10-Flujo-de-Contribucion-con-Fork-es)
-10. [Flujo diario](11-Flujo-Diario-de-Desarrollo-es)
-11. [Diagnóstico](13-Diagnostico-y-Solucion-de-Problemas-es)
-12. [Lista completa de verificación](15-Lista-Completa-de-Verificacion-es)
+9. [Configurar Maven settings en Eclipse](08A-Configurar-Maven-Settings-en-Eclipse-es)
+10. Elija un flujo Git: [oficial](09-Flujo-del-Repositorio-Oficial-es) o [fork](10-Flujo-de-Contribucion-con-Fork-es)
+11. [Flujo diario](11-Flujo-Diario-de-Desarrollo-es)
+12. [Diagnóstico](13-Diagnostico-y-Solucion-de-Problemas-es)
+13. [Lista completa de verificación](15-Lista-Completa-de-Verificacion-es)
 
 ## Inicio rápido
 
@@ -52,4 +53,4 @@ Instale Eclipse por separado en `iDempiere13/eclipse/` antes de ejecutar `eclips
 | P2 | `.p2/` |
 | Git | repositorio oficial o fork personal |
 
-Consulte también la [referencia de comandos](12-Referencia-de-Comandos-es), [seguridad y mantenimiento](14-Seguridad-y-Mantenimiento-es), [siguientes pasos](16-Siguientes-Pasos-Ejecutar-iDempiere-es) y [referencias](Referencias-es).
+Consulte también la [configuración Maven de Eclipse](08A-Configurar-Maven-Settings-en-Eclipse-es), [referencia de comandos](12-Referencia-de-Comandos-es), [seguridad y mantenimiento](14-Seguridad-y-Mantenimiento-es), [siguientes pasos](16-Siguientes-Pasos-Ejecutar-iDempiere-es) y [referencias](Referencias-es).

@@ -39,6 +39,8 @@
 
 - [ ] Eclipse is installed at `iDempiere13/eclipse/eclipse` on Linux or `iDempiere13/eclipse/Eclipse.app` on macOS.
 - [ ] `eclipse-start` opens `workspace-13` with Java 17.
+- [ ] Eclipse **Maven > User Settings** points to `iDempiere13/.m2/settings.xml`.
+- [ ] Eclipse reports `iDempiere13/.m2/repository` as the local repository.
 - [ ] Imported projects come from `sources/idempiere`.
 - [ ] Workspace and P2 paths are not shared with another release.
 
