@@ -1,0 +1,1 @@
+[iDempiere 13 isolated environment](https://github.com/Carl0gonzalez/idempiere-dev-environments/tree/main/iDempiere13) · [Spanish README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere13/README.es.md) · [Report an issue](https://github.com/Carl0gonzalez/idempiere-dev-environments/issues) · MIT License

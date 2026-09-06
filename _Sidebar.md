@@ -1,0 +1,46 @@
+## iDempiere 13 Environment
+
+- [Home](Home)
+- [1. Environment Overview](01-Environment-Overview)
+- [2. System Requirements](02-System-Requirements)
+- [3. Directory and Isolation Model](03-Directory-and-Isolation-Model)
+- [4. Install Prerequisites](04-Install-Prerequisites)
+- [5. Create and Activate](05-Create-and-Activate-the-Environment)
+- [6. Clone Sources](06-Clone-the-iDempiere-Sources)
+- [7. Maven Wrapper and Build](07-Maven-Wrapper-and-Build)
+- [8. Eclipse Setup](08-Eclipse-Setup)
+- [9. Official Repository Workflow](09-Official-Repository-Workflow)
+- [10. Fork Contribution Workflow](10-Fork-Contribution-Workflow)
+- [11. Daily Development Workflow](11-Daily-Development-Workflow)
+- [12. Command Reference](12-Command-Reference)
+- [13. Diagnostics and Troubleshooting](13-Diagnostics-and-Troubleshooting)
+- [14. Security and Maintenance](14-Security-and-Maintenance)
+- [15. Complete Setup Checklist](15-Complete-Setup-Checklist)
+- [16. Next Steps: Running iDempiere](16-Next-Steps-Running-iDempiere)
+- [References](References)
+
+## Español
+
+- [Inicio](Inicio-es)
+- [1. Descripción general](01-Descripcion-General-del-Entorno-es)
+- [2. Requisitos](02-Requisitos-del-Sistema-es)
+- [3. Directorios y aislamiento](03-Directorios-y-Modelo-de-Aislamiento-es)
+- [4. Instalar requisitos](04-Instalar-Requisitos-Previos-es)
+- [5. Crear y activar](05-Crear-y-Activar-el-Entorno-es)
+- [6. Clonar fuentes](06-Clonar-las-Fuentes-de-iDempiere-es)
+- [7. Maven Wrapper y build](07-Maven-Wrapper-y-Compilacion-es)
+- [8. Configurar Eclipse](08-Configuracion-de-Eclipse-es)
+- [9. Flujo oficial](09-Flujo-del-Repositorio-Oficial-es)
+- [10. Flujo con fork](10-Flujo-de-Contribucion-con-Fork-es)
+- [11. Flujo diario](11-Flujo-Diario-de-Desarrollo-es)
+- [12. Comandos](12-Referencia-de-Comandos-es)
+- [13. Diagnóstico](13-Diagnostico-y-Solucion-de-Problemas-es)
+- [14. Seguridad](14-Seguridad-y-Mantenimiento-es)
+- [15. Lista de verificación](15-Lista-Completa-de-Verificacion-es)
+- [16. Ejecutar iDempiere](16-Siguientes-Pasos-Ejecutar-iDempiere-es)
+- [Referencias](Referencias-es)
+
+---
+
+- [Main repository](https://github.com/Carl0gonzalez/idempiere-dev-environments)
+- [Spanish README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere13/README.es.md)

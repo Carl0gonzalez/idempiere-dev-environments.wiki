@@ -1,0 +1,52 @@
+# System Requirements
+
+[Versión en español](02-Requisitos-del-Sistema-es)
+
+## Supported host assumptions
+
+The environment is implemented for Linux with Bash-compatible scripting. The current Java discovery paths target Debian/Ubuntu-style OpenJDK installations. The scripts are used from Bash or Zsh through `direnv`.
+
+## Required before activation
+
+| Requirement | Purpose | Validation |
+|---|---|---|
+| `direnv` | Loads and unloads the directory environment | `direnv version` |
+| Bash-compatible shell | Runs generated wrappers | `bash --version` |
+| Git | Clones and manages iDempiere sources | `git --version` |
+| JDK 17 | Compiles and runs release 13 tooling | `java -version` |
+| Network access | Clone, fetch, push, wrapper and dependency downloads | operation-specific |
+
+`.envrc` searches these Java locations in order:
+
+```text
+/usr/lib/jvm/java-17-openjdk-amd64
+/usr/lib/jvm/java-1.17.0-openjdk-amd64
+/usr/lib/jvm/openjdk-17
+```
+
+Activation fails if none contains an executable `bin/java`.
+
+## Required for specific workflows
+
+| Requirement | When needed |
+|---|---|
+| OpenSSH client | SSH-based fork URLs and GitHub authentication checks |
+| GitHub account and fork | Contributing through Pull Requests |
+| Eclipse | IDE-based development and debugging |
+| Disk space | Sources, Eclipse, Maven distributions, dependencies, P2 data, and workspace metadata |
+| Git credentials | Private fork access or any push operation |
+
+No fixed storage figure is promised because cache and workspace sizes depend on the build and installed Eclipse features.
+
+## External runtime requirements
+
+A database and application runtime configuration are required to run a complete iDempiere server, but they are outside the scope of `.envrc`. See [Next Steps: Running iDempiere](16-Next-Steps-Running-iDempiere).
+
+## Compatibility notes
+
+- JDK 11 is not accepted by this environment.
+- A global Maven installation is neither required nor used by `mvn13`.
+- The environment expects an Eclipse executable at `eclipse/eclipse`, but does not pin or download an Eclipse release.
+- Paths containing spaces are supported by the current wrappers.
+
+Continue with [Directory and Isolation Model](03-Directory-and-Isolation-Model).
