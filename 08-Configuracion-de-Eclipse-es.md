@@ -2,7 +2,7 @@
 
 [English version](08-Eclipse-Setup)
 
-Instale Eclipse de forma que exista `iDempiere13/eclipse/eclipse`. `.envrc` no descarga ni fija una release de Eclipse; compruebe compatibilidad con las fuentes y documentación vigentes.
+Instale Eclipse como `iDempiere13/eclipse/eclipse` en Linux o `iDempiere13/eclipse/Eclipse.app/Contents/MacOS/eclipse` en macOS. `.envrc` no descarga ni fija una release de Eclipse; compruebe compatibilidad con las fuentes y documentación vigentes.
 
 Antes de importar:
 
@@ -22,6 +22,6 @@ Para mostrar el selector:
 eclipse-choose
 ```
 
-Ambos usan Java 17, `.p2/configuration`, `GDK_BACKEND=x11` y log de consola. El primero fija `workspace-13`; el segundo lo propone con `@noDefault`.
+Ambos usan Java 17, `.p2/configuration` y log de consola. En Linux definen `GDK_BACKEND=x11`; en macOS inician el ejecutable nativo de `Eclipse.app` sin esa variable. El primero fija `workspace-13`; el segundo lo propone con `@noDefault`.
 
 Importe los proyectos desde `sources/idempiere`, pero mantenga el workspace separado de las fuentes. Compruebe que Java, workspace y P2 no pertenezcan a otra versión.

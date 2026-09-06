@@ -4,7 +4,7 @@
 
 ## Host
 
-- [ ] Linux y shell compatible con Bash.
+- [ ] Linux o macOS y shell compatible con Bash.
 - [ ] `direnv` instalado con hook activo.
 - [ ] Git y JDK 17 instalados.
 - [ ] SSH y credenciales disponibles si corresponde.
@@ -23,7 +23,7 @@
 - [ ] `mvnw` existe y es ejecutable.
 - [ ] Maven user home y repositorio están en `.m2`.
 - [ ] `mvn13 validate` y `mvn13 verify` revisados.
-- [ ] Eclipse existe en `eclipse/eclipse`.
+- [ ] Eclipse existe en `eclipse/eclipse` en Linux o `eclipse/Eclipse.app` en macOS.
 - [ ] Eclipse abre `workspace-13` con Java 17.
 - [ ] Proyectos importados desde `sources/idempiere`.
 

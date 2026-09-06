@@ -4,7 +4,7 @@
 
 ## Host
 
-- [ ] Linux host with a Bash-compatible shell.
+- [ ] Linux or macOS host with a Bash-compatible shell.
 - [ ] `direnv` installed and shell hook active.
 - [ ] Git installed.
 - [ ] JDK 17 installed in a recognized path.
@@ -37,7 +37,7 @@
 
 ## Eclipse
 
-- [ ] Eclipse is installed at `iDempiere13/eclipse/eclipse`.
+- [ ] Eclipse is installed at `iDempiere13/eclipse/eclipse` on Linux or `iDempiere13/eclipse/Eclipse.app` on macOS.
 - [ ] `eclipse-start` opens `workspace-13` with Java 17.
 - [ ] Imported projects come from `sources/idempiere`.
 - [ ] Workspace and P2 paths are not shared with another release.

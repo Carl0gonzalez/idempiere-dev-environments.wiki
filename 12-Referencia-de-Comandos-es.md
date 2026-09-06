@@ -5,7 +5,7 @@
 | Comando | Función | Condiciones y efectos |
 |---|---|---|
 | `mvn13 [argumentos]` | Ejecuta `./mvnw` | Requiere `mvnw`; puede descargar y escribir en `.m2` |
-| `eclipse-start` | Abre Eclipse con `workspace-13` | Requiere `eclipse/eclipse` |
+| `eclipse-start` | Abre Eclipse con `workspace-13` | Requiere el ejecutable de Eclipse correspondiente a la plataforma |
 | `eclipse-choose` | Abre el selector de workspace | Propone el workspace aislado |
 | `idempiere-root` | Abre una shell en las fuentes | Requiere el clon |
 | `idempiere-clone` | Elige modo Git y clona `release-13` | Interactivo; red; escribe fuentes y configuración |

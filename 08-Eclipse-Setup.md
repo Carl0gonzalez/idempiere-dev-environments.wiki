@@ -4,10 +4,11 @@
 
 ## Install Eclipse locally
 
-Extract the selected Eclipse distribution so this file is executable:
+Install the selected Eclipse distribution so the platform-specific file is executable:
 
 ```text
-iDempiere13/eclipse/eclipse
+Linux: iDempiere13/eclipse/eclipse
+macOS: iDempiere13/eclipse/Eclipse.app/Contents/MacOS/eclipse
 ```
 
 The environment does not download Eclipse and does not guarantee a particular release. Choose a release compatible with the current iDempiere development documentation and cloned source metadata.
@@ -33,7 +34,8 @@ The wrapper starts Eclipse with:
 - Java from `JAVA_HOME/bin/java`;
 - workspace `workspace-13`;
 - P2 configuration `.p2/configuration`;
-- `GDK_BACKEND=x11`;
+- `GDK_BACKEND=x11` on Linux only;
+- the native `Eclipse.app` executable on macOS;
 - console logging enabled.
 
 ## Start with the workspace chooser

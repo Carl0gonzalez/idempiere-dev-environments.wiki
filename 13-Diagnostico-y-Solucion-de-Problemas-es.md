@@ -39,6 +39,6 @@ Use `release-13`, guarde o descarte deliberadamente cambios y corrija remotos. U
 
 ## Maven o Eclipse
 
-Compruebe `test -x sources/idempiere/mvnw` y `test -x eclipse/eclipse`. No sustituya `mvn13` por Maven global. Para descargas revise red, proxy y certificados. Eclipse fuerza `GDK_BACKEND=x11`.
+Compruebe `test -x sources/idempiere/mvnw` y el ejecutable de Eclipse: `eclipse/eclipse` en Linux o `eclipse/Eclipse.app/Contents/MacOS/eclipse` en macOS. No sustituya `mvn13` por Maven global. Para descargas revise red, proxy y certificados. Eclipse define `GDK_BACKEND=x11` sólo en Linux.
 
 Tras dos `direnv reload`, `PATH` y `MAVEN_OPTS` no deben acumular valores administrados.

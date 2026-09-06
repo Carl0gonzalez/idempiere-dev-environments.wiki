@@ -62,11 +62,12 @@ Verify connectivity, proxy configuration, DNS, certificates, and repository avai
 ## Eclipse does not start
 
 ```sh
-test -x eclipse/eclipse
+test -x eclipse/eclipse # Linux
+test -x eclipse/Eclipse.app/Contents/MacOS/eclipse # macOS
 idempiere-doctor
 ```
 
-Confirm the executable, Java 17, display session, and platform compatibility. The wrappers force `GDK_BACKEND=x11`.
+Confirm the executable, Java 17, display session, and platform compatibility. The wrappers set `GDK_BACKEND=x11` only on Linux and use the native application executable on macOS.
 
 ## Values accumulate after reload
 

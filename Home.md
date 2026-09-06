@@ -4,7 +4,7 @@
 
 This Wiki explains how to create, configure, validate, and use the isolated iDempiere 13 development environment provided by the [`iDempiere13/.envrc`](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere13/.envrc) file.
 
-The environment is intended for developers who need a repeatable Linux workspace for building iDempiere, inspecting the source code, or contributing through a personal fork without mixing Java, Maven, Eclipse, P2, workspaces, or Git configuration with other iDempiere releases.
+The environment is intended for developers who need a repeatable Linux or macOS workspace for building iDempiere, inspecting the source code, or contributing through a personal fork without mixing Java, Maven, Eclipse, P2, workspaces, or Git configuration with other iDempiere releases.
 
 > **Status**
 > This documentation describes the behavior implemented by the current `.envrc`. The environment prepares local development tools and paths; it does not install Eclipse, clone sources automatically, provision a database, or guarantee that the upstream build succeeds.

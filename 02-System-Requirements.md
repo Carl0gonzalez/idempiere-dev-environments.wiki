@@ -4,7 +4,7 @@
 
 ## Supported host assumptions
 
-The environment is implemented for Linux with Bash-compatible scripting. The current Java discovery paths target Debian/Ubuntu-style OpenJDK installations. The scripts are used from Bash or Zsh through `direnv`.
+The environment supports Linux and macOS with Bash-compatible scripting. Linux Java discovery targets common Debian/Ubuntu OpenJDK paths; macOS discovery uses `/usr/libexec/java_home`. The scripts are used from Bash or Zsh through `direnv`.
 
 ## Required before activation
 
@@ -16,7 +16,7 @@ The environment is implemented for Linux with Bash-compatible scripting. The cur
 | JDK 17 | Compiles and runs release 13 tooling | `java -version` |
 | Network access | Clone, fetch, push, wrapper and dependency downloads | operation-specific |
 
-`.envrc` searches these Java locations in order:
+On Linux, `.envrc` searches these Java locations in order:
 
 ```text
 /usr/lib/jvm/java-17-openjdk-amd64
@@ -25,6 +25,8 @@ The environment is implemented for Linux with Bash-compatible scripting. The cur
 ```
 
 Activation fails if none contains an executable `bin/java`.
+
+On macOS, it resolves JDK 17 with `/usr/libexec/java_home -v 17`. Use `/usr/libexec/java_home -V` to inspect registered JDKs.
 
 ## Required for specific workflows
 
@@ -46,7 +48,7 @@ A database and application runtime configuration are required to run a complete 
 
 - JDK 11 is not accepted by this environment.
 - A global Maven installation is neither required nor used by `mvn13`.
-- The environment expects an Eclipse executable at `eclipse/eclipse`, but does not pin or download an Eclipse release.
+- The environment expects `eclipse/eclipse` on Linux or `eclipse/Eclipse.app/Contents/MacOS/eclipse` on macOS, but does not pin or download an Eclipse release.
 - Paths containing spaces are supported by the current wrappers.
 
 Continue with [Directory and Isolation Model](03-Directory-and-Isolation-Model).

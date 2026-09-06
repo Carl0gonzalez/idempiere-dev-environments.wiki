@@ -13,6 +13,15 @@ sudo apt install -y direnv git openssh-client openjdk-17-jdk
 
 En otras distribuciones confirme los nombres. Verifique con `direnv version`, `git --version`, `ssh -V` y `java -version`.
 
+En macOS con Homebrew:
+
+```sh
+brew install direnv git openjdk@17
+/usr/libexec/java_home -V
+```
+
+Si Homebrew indica que debe registrar el JDK en macOS, siga la nota mostrada por `brew info openjdk@17` antes de activar el entorno.
+
 ## Hook de `direnv`
 
 Zsh:
@@ -36,4 +45,4 @@ git config --global user.name "Su Nombre"
 git config --global user.email "usted@example.com"
 ```
 
-Si usará SSH, verifique `ssh -T git@github.com`. Descargue Eclipse desde su proyecto oficial y prepárelo para que exista `iDempiere13/eclipse/eclipse`. No instale Maven global para este entorno: se usa el Wrapper del clon.
+Si usará SSH, verifique `ssh -T git@github.com`. Descargue Eclipse desde su proyecto oficial. El ejecutable debe quedar en `iDempiere13/eclipse/eclipse` en Linux o `iDempiere13/eclipse/Eclipse.app/Contents/MacOS/eclipse` en macOS. No instale Maven global para este entorno: se usa el Wrapper del clon.

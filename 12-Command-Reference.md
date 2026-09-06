@@ -7,8 +7,8 @@
 | Command | Purpose | Preconditions and side effects |
 |---|---|---|
 | `mvn13 [arguments]` | Runs `./mvnw` in the clone | Requires executable `mvnw`; may download and write into `.m2` |
-| `eclipse-start` | Starts Eclipse with `workspace-13` | Requires `eclipse/eclipse`; starts a GUI process |
-| `eclipse-choose` | Starts Eclipse with workspace chooser | Requires `eclipse/eclipse`; proposes the isolated workspace |
+| `eclipse-start` | Starts Eclipse with `workspace-13` | Requires the platform-specific Eclipse executable; starts a GUI process |
+| `eclipse-choose` | Starts Eclipse with workspace chooser | Requires the platform-specific Eclipse executable; proposes the isolated workspace |
 | `idempiere-root` | Opens a shell in the source clone | Requires `sources/idempiere` |
 | `idempiere-clone` | Selects Git mode and clones `release-13` | Interactive; uses network; writes sources and `.idempiere-git.env` |
 | `idempiere-remotes` | Displays mode and remote roles | Requires a clone and valid persisted mode |
