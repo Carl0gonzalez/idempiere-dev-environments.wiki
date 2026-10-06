@@ -1,8 +1,5 @@
 # Entorno aislado de desarrollo para iDempiere 14
 
-> **Disponibilidad de la plantilla (2026-10-06)**
-> Esta guía corresponde al nuevo entorno `iDempiere14` preparado localmente. La carpeta todavía no está publicada en el repositorio principal; los enlaces a esa carpeta estarán disponibles cuando se publique. Para seguir los pasos necesita una copia del `.envrc` actualizado. No copie el archivo de otra versión sin adaptar sus requisitos.
-
 [English version](Home)
 
 Esta Wiki explica cómo crear, configurar, validar y usar el entorno aislado de iDempiere 14 definido por [`iDempiere14/.envrc`](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/.envrc).

@@ -1,8 +1,5 @@
 # Crear y activar el entorno
 
-> **Disponibilidad de la plantilla (2026-10-06)**
-> Esta guía corresponde al nuevo entorno `iDempiere14` preparado localmente. La carpeta todavía no está publicada en el repositorio principal; los enlaces a esa carpeta estarán disponibles cuando se publique. Para seguir los pasos necesita una copia del `.envrc` actualizado. No copie el archivo de otra versión sin adaptar sus requisitos.
-
 [English version](05-Create-and-Activate-the-Environment)
 
 ```sh

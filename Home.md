@@ -1,8 +1,5 @@
 # iDempiere 14 Isolated Development Environment
 
-> **Template availability (2026-10-06)**
-> This guide describes the new locally prepared `iDempiere14` environment. Its directory is not yet published in the main repository; links to that directory become available after publication. These steps require a copy of the updated `.envrc`. Do not substitute another version's file without adapting its requirements.
-
 [Versión en español](Inicio-es)
 
 This Wiki explains how to create, configure, validate, and use the isolated iDempiere 14 development environment provided by the [`iDempiere14/.envrc`](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/.envrc) file.
@@ -72,7 +69,7 @@ eclipse-start
 - [Next Steps: Running iDempiere](16-Next-Steps-Running-iDempiere) separates environment setup from database and runtime setup.
 - [References](References) records the project and official iDempiere documentation used as context.
 
-The shorter [English README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/README.md) and [Spanish README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/README.es.md) are planned at these paths in the main repository; see the availability notice above.
+The shorter [English README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/README.md) and [Spanish README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/README.es.md) are available in the main repository.
 
 ## Development branch
 

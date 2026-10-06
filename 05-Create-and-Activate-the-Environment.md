@@ -1,8 +1,5 @@
 # Create and Activate the Environment
 
-> **Template availability (2026-10-06)**
-> This guide describes the new locally prepared `iDempiere14` environment. Its directory is not yet published in the main repository; links to that directory become available after publication. These steps require a copy of the updated `.envrc`. Do not substitute another version's file without adapting its requirements.
-
 [Versión en español](05-Crear-y-Activar-el-Entorno-es)
 
 ## 1. Clone this repository
