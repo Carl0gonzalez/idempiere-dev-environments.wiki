@@ -4,7 +4,7 @@
 
 `.envrc` se ejecuta en la shell del desarrollador. Revise cada cambio antes de `direnv allow`.
 
-`.gitignore` excluye `.direnv`, `.idempiere-git.env`, `.local-bin`, `.m2`, `.p2`, Eclipse, `workspace-13` y `sources`. No confirme credenciales, tokens, claves SSH privadas, secretos Maven, cachés ni wrappers generados.
+`.gitignore` excluye `.direnv`, `.idempiere-git.env`, `.local-bin`, `.local-share`, `.m2`, `.p2`, Eclipse, `workspace-14` y `sources`. No confirme credenciales, tokens, claves SSH privadas, secretos Maven, cachés ni wrappers generados.
 
 `.idempiere-git.env` se analiza como datos declarativos, se escribe de forma atómica y recibe permisos `600`. No coloque credenciales en sus URL.
 

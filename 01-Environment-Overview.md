@@ -4,7 +4,7 @@
 
 ## Purpose
 
-The iDempiere 13 environment makes the development toolchain local to one directory. Entering that directory activates version-specific variables and commands; leaving it removes them through `direnv`.
+The iDempiere 14 environment makes the development toolchain local to one directory. Entering that directory activates version-specific variables and commands; leaving it removes them through `direnv`.
 
 It is designed to prevent common cross-version problems:
 
@@ -19,9 +19,9 @@ It is designed to prevent common cross-version problems:
 
 Operational behavior is defined by:
 
-1. `iDempiere13/.envrc` and the wrappers it generates;
-2. `iDempiere13/.gitignore`;
-3. metadata in the cloned `release-13` source tree;
+1. `iDempiere14/.envrc` and the wrappers it generates;
+2. `iDempiere14/.gitignore`;
+3. metadata in the cloned `master` source tree;
 4. official iDempiere documentation for tasks outside this repository.
 
 When this Wiki and `.envrc` disagree, `.envrc` takes precedence.
@@ -30,12 +30,12 @@ When this Wiki and `.envrc` disagree, `.envrc` takes precedence.
 
 ```mermaid
 flowchart LR
-    A[Clone this repository] --> B[Enter iDempiere13]
+    A[Clone this repository] --> B[Enter iDempiere14]
     B --> C[Review and allow .envrc]
     C --> D[Run environment doctor]
     D --> E[Clone official source or fork]
     E --> F[Reload direnv]
-    F --> G[Build with mvn13]
+    F --> G[Build with mvn14]
     G --> H[Open isolated Eclipse]
     H --> I[Daily work and contribution]
 ```
@@ -48,8 +48,9 @@ flowchart LR
 - exports environment paths;
 - creates the minimum local directory structure;
 - creates `.m2/settings.xml` if missing;
-- normalizes its managed Maven option;
-- regenerates nine executable helper commands;
+- preserves inherited `MAVEN_OPTS` and passes Maven paths as quoted arguments;
+- generates ES/EN manual pages in `.local-share/man`;
+- regenerates eleven executable helper commands and a shared helper library;
 - adds Java, Eclipse, and helper directories to `PATH`;
 - prints an environment status panel and non-blocking warnings.
 

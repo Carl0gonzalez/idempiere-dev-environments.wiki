@@ -14,10 +14,11 @@ The environment `.gitignore` excludes:
 .direnv/
 .idempiere-git.env
 .local-bin/
+.local-share/
 .m2/
 .p2/
 eclipse/
-workspace-13/
+workspace-14/
 sources/
 ```
 

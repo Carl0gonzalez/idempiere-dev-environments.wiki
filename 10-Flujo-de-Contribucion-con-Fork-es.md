@@ -20,10 +20,9 @@ Para sincronizar la base:
 idempiere-sync-upstream
 ```
 
-Exige `release-13`, árbol limpio y remotos coincidentes. Hace fetch, `merge --ff-only` desde `upstream/release-13` y push de la base a `origin`.
+Exige `master`, árbol limpio y remotos coincidentes. Hace fetch y `merge --ff-only` desde `upstream/master`; conserva la base actualizada localmente. Para publicarla ejecute explícitamente `git -C sources/idempiere push origin master`.
 
-> **Advertencia**
-> Esta sincronización realiza un push real al fork; requiere red y credenciales.
+> La sincronización usa red pero no publica al fork. El push es una operación separada y explícita.
 
 Para una rama nueva:
 

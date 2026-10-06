@@ -2,7 +2,7 @@
 
 [Versión en español](09-Flujo-del-Repositorio-Oficial-es)
 
-Official mode is intended for studying and building `release-13` directly from the upstream project.
+Official mode is intended for studying and building `master` directly from the upstream project.
 
 ## Remote model
 
@@ -28,12 +28,12 @@ idempiere-sync-upstream
 In official mode, this command requires:
 
 - an existing Git clone;
-- current branch `release-13`;
+- current branch `master`;
 - a clean working tree;
 - `origin` equal to the official URL;
 - no `upstream` remote.
 
-It runs a fast-forward-only pull from `origin/release-13`. It never resets or force-pushes.
+It runs a fast-forward-only pull from `origin/master`. It never resets or force-pushes.
 
 ## Create a local feature branch
 

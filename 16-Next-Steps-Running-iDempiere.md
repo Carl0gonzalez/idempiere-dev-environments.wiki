@@ -13,12 +13,12 @@ Completing this environment prepares sources, build tooling, Git, and Eclipse is
 - selecting and launching Eclipse run configurations;
 - starting, stopping, and upgrading an application server.
 
-These tasks are intentionally not automated by this repository. Database versions, seed packages, setup properties, and runtime commands must match the actual iDempiere 13 source and official installation documentation.
+These tasks are intentionally not automated by this repository. Database versions, seed packages, setup properties, and runtime commands must match the actual iDempiere 14 source and official installation documentation.
 
 ## Recommended handoff
 
 1. Complete the [setup checklist](15-Complete-Setup-Checklist).
-2. Confirm `mvn13 verify` or diagnose its failure.
+2. Confirm `mvn14 verify` or diagnose its failure.
 3. Read the current official iDempiere basic installation and development guides.
 4. Provision a development-only database using secure local credentials.
 5. Import the release-compatible seed database.

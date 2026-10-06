@@ -2,7 +2,7 @@
 
 [English version](09-Official-Repository-Workflow)
 
-El modo oficial sirve para estudiar y compilar `release-13` directamente desde upstream:
+El modo oficial sirve para estudiar y compilar `master` directamente desde upstream:
 
 ```text
 origin   -> https://github.com/idempiere/idempiere.git
@@ -11,7 +11,7 @@ upstream -> n/a
 
 Seleccione la opción `1` en `idempiere-clone`, ejecute `direnv reload` y confirme con `idempiere-remotes`.
 
-`idempiere-sync-upstream` exige clon, rama `release-13`, árbol limpio, origin oficial y ausencia de upstream. Ejecuta un pull sólo fast-forward; no usa reset ni force push.
+`idempiere-sync-upstream` exige clon, rama `master`, árbol limpio, origin oficial y ausencia de upstream. Ejecuta un pull sólo fast-forward; no usa reset ni force push.
 
 ```sh
 idempiere-new-feature experiment-local-change

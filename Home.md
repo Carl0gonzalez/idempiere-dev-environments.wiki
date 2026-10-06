@@ -1,8 +1,11 @@
-# iDempiere 13 Isolated Development Environment
+# iDempiere 14 Isolated Development Environment
+
+> **Template availability (2026-10-06)**
+> This guide describes the new locally prepared `iDempiere14` environment. Its directory is not yet published in the main repository; links to that directory become available after publication. These steps require a copy of the updated `.envrc`. Do not substitute another version's file without adapting its requirements.
 
 [Versión en español](Inicio-es)
 
-This Wiki explains how to create, configure, validate, and use the isolated iDempiere 13 development environment provided by the [`iDempiere13/.envrc`](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere13/.envrc) file.
+This Wiki explains how to create, configure, validate, and use the isolated iDempiere 14 development environment provided by the [`iDempiere14/.envrc`](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/.envrc) file.
 
 The environment is intended for developers who need a repeatable Linux or macOS workspace for building iDempiere, inspecting the source code, or contributing through a personal fork without mixing Java, Maven, Eclipse, P2, workspaces, or Git configuration with other iDempiere releases.
 
@@ -33,15 +36,15 @@ New users should follow these pages in order:
 
 ```sh
 git clone git@github.com:Carl0gonzalez/idempiere-dev-environments.git
-cd idempiere-dev-environments/iDempiere13
+cd idempiere-dev-environments/iDempiere14
 direnv allow
 idempiere-doctor
 idempiere-clone
 direnv reload
-mvn13 verify
+mvn14 verify
 ```
 
-Install Eclipse separately in `iDempiere13/eclipse/` before running:
+Install Eclipse separately in `iDempiere14/eclipse/` before running:
 
 ```sh
 eclipse-start
@@ -51,12 +54,12 @@ eclipse-start
 
 | Item | Value |
 |---|---|
-| iDempiere branch | `release-13` |
+| iDempiere branch | `master` |
 | Required Java | JDK 17 |
 | Maven | Maven Wrapper from the iDempiere clone |
 | Expected wrapper version | Maven 3.9.10, verified after cloning |
 | Sources | `sources/idempiere/` |
-| Eclipse workspace | `workspace-13/` |
+| Eclipse workspace | `workspace-14/` |
 | Maven user home | `.m2/` |
 | P2 state | `.p2/` |
 | Git models | official repository or personal fork |
@@ -69,4 +72,8 @@ eclipse-start
 - [Next Steps: Running iDempiere](16-Next-Steps-Running-iDempiere) separates environment setup from database and runtime setup.
 - [References](References) records the project and official iDempiere documentation used as context.
 
-The shorter [English README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere13/README.md) and [Spanish README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere13/README.es.md) remain available in the main repository.
+The shorter [English README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/README.md) and [Spanish README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/README.es.md) are planned at these paths in the main repository; see the availability notice above.
+
+## Development branch
+
+The environment follows `master`, not `release-14`. This branch evolves: the reviewed POM declares `14.0.0-SNAPSHOT`, JDK 17 and Tycho 4.0.8. Recheck the POM and Wrapper properties after updating the checkout.

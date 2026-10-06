@@ -2,7 +2,7 @@
 
 [English version](13-Diagnostics-and-Troubleshooting)
 
-Empiece con `idempiere-doctor`. Revisa directorios, Java 17, Git, configuración declarativa, clon, rama, remotos, Maven Wrapper, POM, Eclipse, P2, workspace y SSH condicional.
+Empiece con `idempiere-doctor`. Revisa directorios, Java 17, Git, configuración declarativa, clon, rama, remotos, Maven Wrapper, POM, Eclipse, P2, workspace y SSH sólo con `--network`.
 
 ## El entorno no activa
 
@@ -35,10 +35,10 @@ git -C sources/idempiere status --short
 idempiere-remotes
 ```
 
-Use `release-13`, guarde o descarte deliberadamente cambios y corrija remotos. Una divergencia requiere resolución manual.
+Use `master`, guarde o descarte deliberadamente cambios y corrija remotos. Una divergencia requiere resolución manual.
 
 ## Maven o Eclipse
 
-Compruebe `test -x sources/idempiere/mvnw` y el ejecutable de Eclipse: `eclipse/eclipse` en Linux o `eclipse/Eclipse.app/Contents/MacOS/eclipse` en macOS. No sustituya `mvn13` por Maven global. Para descargas revise red, proxy y certificados. Eclipse define `GDK_BACKEND=x11` sólo en Linux.
+Compruebe `test -x sources/idempiere/mvnw` y el ejecutable de Eclipse: `eclipse/eclipse` en Linux o `eclipse/Eclipse.app/Contents/MacOS/eclipse` en macOS. No sustituya `mvn14` por Maven global. Para descargas revise red, proxy y certificados. Eclipse define `GDK_BACKEND=x11` sólo en Linux.
 
 Tras dos `direnv reload`, `PATH` y `MAVEN_OPTS` no deben acumular valores administrados.

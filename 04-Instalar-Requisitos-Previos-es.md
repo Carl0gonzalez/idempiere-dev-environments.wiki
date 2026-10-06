@@ -45,4 +45,4 @@ git config --global user.name "Su Nombre"
 git config --global user.email "usted@example.com"
 ```
 
-Si usará SSH, verifique `ssh -T git@github.com`. Descargue Eclipse desde su proyecto oficial. El ejecutable debe quedar en `iDempiere13/eclipse/eclipse` en Linux o `iDempiere13/eclipse/Eclipse.app/Contents/MacOS/eclipse` en macOS. No instale Maven global para este entorno: se usa el Wrapper del clon.
+Si usará SSH, verifique `ssh -T git@github.com`. Descargue Eclipse desde su proyecto oficial. El ejecutable debe quedar en `iDempiere14/eclipse/eclipse` en Linux o `iDempiere14/eclipse/Eclipse.app/Contents/MacOS/eclipse` en macOS. No instale Maven global para este entorno: se usa el Wrapper del clon.

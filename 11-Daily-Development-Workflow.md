@@ -5,7 +5,7 @@
 ## Start a session
 
 ```sh
-cd idempiere-dev-environments/iDempiere13
+cd idempiere-dev-environments/iDempiere14
 direnv allow
 idempiere-doctor
 idempiere-remotes
@@ -29,7 +29,7 @@ On the base branch with a clean tree:
 idempiere-sync-upstream
 ```
 
-Remember that fork mode also pushes the updated base to `origin`.
+Synchronization updates the local base only. Publish separately with `git -C sources/idempiere push origin master` when needed.
 
 ## Create isolated work
 
@@ -40,7 +40,7 @@ idempiere-new-feature my-feature-name
 Build from anywhere within the active environment:
 
 ```sh
-mvn13 verify
+mvn14 verify
 ```
 
 Open the fixed IDE workspace:
@@ -51,7 +51,7 @@ eclipse-start
 
 ## End or switch sessions
 
-Leaving `iDempiere13/` causes `direnv` to remove its exported values. Enter another version directory to activate that version's Java, Maven, P2, and workspace paths.
+Leaving `iDempiere14/` causes `direnv` to remove its exported values. Enter another version directory to activate that version's Java, Maven, P2, and workspace paths.
 
 ## After environment changes
 

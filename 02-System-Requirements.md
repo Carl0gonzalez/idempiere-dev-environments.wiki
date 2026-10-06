@@ -13,7 +13,7 @@ The environment supports Linux and macOS with Bash-compatible scripting. Linux J
 | `direnv` | Loads and unloads the directory environment | `direnv version` |
 | Bash-compatible shell | Runs generated wrappers | `bash --version` |
 | Git | Clones and manages iDempiere sources | `git --version` |
-| JDK 17 | Compiles and runs release 13 tooling | `java -version` |
+| JDK 17 | Compiles and runs master tooling | `java -version` |
 | Network access | Clone, fetch, push, wrapper and dependency downloads | operation-specific |
 
 On Linux, `.envrc` searches these Java locations in order:
@@ -24,7 +24,7 @@ On Linux, `.envrc` searches these Java locations in order:
 /usr/lib/jvm/openjdk-17
 ```
 
-Activation fails if none contains an executable `bin/java`.
+Activation requires executable `bin/java` and `bin/javac`, with `javac` major 17. You may set `IDEMPIERE_JAVA_HOME_OVERRIDE` (or `IDEMPIERE_JAVA_HOME`) before loading the environment.
 
 On macOS, it resolves JDK 17 with `/usr/libexec/java_home -v 17`. Use `/usr/libexec/java_home -V` to inspect registered JDKs.
 
@@ -47,7 +47,7 @@ A database and application runtime configuration are required to run a complete 
 ## Compatibility notes
 
 - JDK 11 is not accepted by this environment.
-- A global Maven installation is neither required nor used by `mvn13`.
+- A global Maven installation is neither required nor used by `mvn14`.
 - The environment expects `eclipse/eclipse` on Linux or `eclipse/Eclipse.app/Contents/MacOS/eclipse` on macOS, but does not pin or download an Eclipse release.
 - Paths containing spaces are supported by the current wrappers.
 

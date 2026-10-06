@@ -8,8 +8,8 @@ Fork mode separates your writable repository from the official iDempiere source.
 
 ```mermaid
 flowchart LR
-    U[Upstream official repository] -->|fetch and fast-forward| L[Local release-13]
-    L -->|push base branch| O[Origin personal fork]
+    U[Upstream official repository] -->|fetch and fast-forward| L[Local master]
+    L -->|manual push of base branch| O[Origin personal fork]
     L --> F[Local feature branch]
     F -->|manual push and Pull Request| O
 ```
@@ -34,10 +34,9 @@ idempiere-remotes
 idempiere-sync-upstream
 ```
 
-This command requires `release-13`, a clean tree, and matching remotes. It fetches `upstream/release-13`, applies `merge --ff-only`, and pushes the updated `release-13` to `origin`.
+This command requires `master`, a clean tree, and matching remotes. It fetches upstream, applies `merge --ff-only` from `upstream/master`, and leaves the updated `master` local. Publish separately with `git -C sources/idempiere push origin master` when needed.
 
-> **Warning**
-> In fork mode this command performs a real push to your fork. It does not force-push, but credentials and network access are required.
+> Synchronization uses network access but does not publish to the fork. A push is an explicit separate operation.
 
 ## Create a feature branch
 

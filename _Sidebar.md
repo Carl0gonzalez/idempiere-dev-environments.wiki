@@ -1,4 +1,4 @@
-## iDempiere 13 Environment
+## iDempiere 14 Environment
 
 - [Home](Home)
 - [1. Environment Overview](01-Environment-Overview)
@@ -45,4 +45,4 @@
 ---
 
 - [Main repository](https://github.com/Carl0gonzalez/idempiere-dev-environments)
-- [Spanish README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere13/README.es.md)
+- [Spanish README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/README.es.md)

@@ -55,7 +55,7 @@ idempiere-remotes
 git -C sources/idempiere branch --show-current
 ```
 
-The branch must be `release-13`. In fork mode, verify labels explicitly show `Origin (fork)` and `Upstream (official)`.
+The branch must be `master`. In fork mode, verify `origin` points to your fork and `upstream` to the official repository. Run `idempiere-git-check` to validate them.
 
 ## Safety behavior
 

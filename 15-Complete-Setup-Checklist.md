@@ -13,7 +13,7 @@
 ## Repository and activation
 
 - [ ] `idempiere-dev-environments` cloned.
-- [ ] Working directory is `iDempiere13/`.
+- [ ] Working directory is `iDempiere14/`.
 - [ ] `.envrc` reviewed.
 - [ ] `direnv allow` succeeds.
 - [ ] `idempiere-doctor` reports no blocking Java or base-environment failure.
@@ -22,7 +22,7 @@
 
 - [ ] `idempiere-clone` completed.
 - [ ] `direnv reload` completed.
-- [ ] Current branch is `release-13`.
+- [ ] Current branch is `master`.
 - [ ] Git mode is `official` or `fork` as intended.
 - [ ] `idempiere-remotes` labels remote roles correctly.
 - [ ] `.idempiere-git.env` is not tracked.
@@ -30,17 +30,17 @@
 ## Maven
 
 - [ ] `sources/idempiere/mvnw` exists and is executable.
-- [ ] Maven user home is under `iDempiere13/.m2`.
-- [ ] Local repository is under `iDempiere13/.m2/repository`.
-- [ ] `mvn13 validate` completes as expected for the current source tree.
-- [ ] `mvn13 verify` completes, or build failures have been diagnosed separately.
+- [ ] Maven user home is under `iDempiere14/.m2`.
+- [ ] Local repository is under `iDempiere14/.m2/repository`.
+- [ ] `mvn14 validate` completes as expected for the current source tree.
+- [ ] `mvn14 verify` completes, or build failures have been diagnosed separately.
 
 ## Eclipse
 
-- [ ] Eclipse is installed at `iDempiere13/eclipse/eclipse` on Linux or `iDempiere13/eclipse/Eclipse.app` on macOS.
-- [ ] `eclipse-start` opens `workspace-13` with Java 17.
-- [ ] Eclipse **Maven > User Settings** points to `iDempiere13/.m2/settings.xml`.
-- [ ] Eclipse reports `iDempiere13/.m2/repository` as the local repository.
+- [ ] Eclipse is installed at `iDempiere14/eclipse/eclipse` on Linux or `iDempiere14/eclipse/Eclipse.app` on macOS.
+- [ ] `eclipse-start` opens `workspace-14` with Java 17.
+- [ ] Eclipse **Maven > User Settings** points to `iDempiere14/.m2/settings.xml`.
+- [ ] Eclipse reports `iDempiere14/.m2/repository` as the local repository.
 - [ ] Imported projects come from `sources/idempiere`.
 - [ ] Workspace and P2 paths are not shared with another release.
 

@@ -9,7 +9,7 @@ Ejecute `idempiere-clone` y elija:
 
 El modo oficial sirve para estudio y builds locales; el fork es el flujo de contribución.
 
-El fork acepta URLs HTTP(S), `ssh://` o `git@host:ruta`, sin espacios ni controles. Las fuentes quedan en `sources/idempiere`, rama `release-13`.
+El fork acepta URLs HTTP(S), `ssh://` o `git@host:ruta`, sin espacios ni controles. Las fuentes quedan en `sources/idempiere`, rama `master`.
 
 La selección se guarda en `.idempiere-git.env` con permisos `600`, escritura atómica y formato declarativo que no se evalúa como shell.
 

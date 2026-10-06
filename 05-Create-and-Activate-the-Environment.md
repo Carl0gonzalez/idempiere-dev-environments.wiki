@@ -1,12 +1,15 @@
 # Create and Activate the Environment
 
+> **Template availability (2026-10-06)**
+> This guide describes the new locally prepared `iDempiere14` environment. Its directory is not yet published in the main repository; links to that directory become available after publication. These steps require a copy of the updated `.envrc`. Do not substitute another version's file without adapting its requirements.
+
 [Versión en español](05-Crear-y-Activar-el-Entorno-es)
 
 ## 1. Clone this repository
 
 ```sh
 git clone git@github.com:Carl0gonzalez/idempiere-dev-environments.git
-cd idempiere-dev-environments/iDempiere13
+cd idempiere-dev-environments/iDempiere14
 ```
 
 Use the HTTPS repository URL instead if SSH access is not configured.
@@ -61,9 +64,9 @@ printf '%s\n' "$JAVA_HOME"
 printf '%s\n' "$MAVEN_USER_HOME"
 printf '%s\n' "$MVN_LOCAL_REPO"
 printf '%s\n' "$ECLIPSE_WORKSPACE"
-command -v mvn13
+command -v mvn14
 ```
 
-All paths should resolve under the current `iDempiere13/` directory except the selected system JDK.
+All paths should resolve under the current `iDempiere14/` directory except the selected system JDK.
 
 Continue with [Clone the iDempiere Sources](06-Clone-the-iDempiere-Sources).

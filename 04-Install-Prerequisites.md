@@ -72,14 +72,14 @@ GitHub normally returns a non-zero shell status even after successful authentica
 
 ## 5. Obtain Eclipse
 
-Download a compatible Eclipse distribution from the official Eclipse project and extract it later into `iDempiere13/eclipse/`. The current `.envrc` does not pin a release or install Eclipse. The expected executable is platform-specific:
+Download a compatible Eclipse distribution from the official Eclipse project and extract it later into `iDempiere14/eclipse/`. The current `.envrc` does not pin a release or install Eclipse. The expected executable is platform-specific:
 
 ```text
-Linux: iDempiere13/eclipse/eclipse
-macOS: iDempiere13/eclipse/Eclipse.app/Contents/MacOS/eclipse
+Linux: iDempiere14/eclipse/eclipse
+macOS: iDempiere14/eclipse/Eclipse.app/Contents/MacOS/eclipse
 ```
 
 > **Important**
-> A global Maven installation is not a prerequisite. iDempiere 13 uses the Maven Wrapper from the cloned project.
+> A global Maven installation is not a prerequisite. iDempiere 14 uses the Maven Wrapper from the cloned project.
 
 Continue with [Create and Activate the Environment](05-Create-and-Activate-the-Environment).

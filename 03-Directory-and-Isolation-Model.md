@@ -4,14 +4,15 @@
 
 ## Layout
 
-All paths are relative to the `iDempiere13/` environment root:
+All paths are relative to the `iDempiere14/` environment root:
 
 ```text
-iDempiere13/
+iDempiere14/
 ├── .envrc                    versioned source of truth
 ├── .gitignore                local-data exclusions
 ├── .idempiere-git.env        generated private Git mode configuration
 ├── .local-bin/               generated helper commands
+├── .local-share/man/         generated ES/EN manuals
 ├── .m2/
 │   ├── settings.xml          generated when missing
 │   ├── repository/           isolated dependency repository
@@ -19,8 +20,8 @@ iDempiere13/
 ├── .p2/                      isolated Eclipse P2 state
 ├── eclipse/                  Eclipse supplied by the developer
 ├── sources/
-│   └── idempiere/            release-13 source clone
-└── workspace-13/             isolated Eclipse workspace
+│   └── idempiere/            master source clone
+└── workspace-14/             isolated Eclipse workspace
 ```
 
 ## Isolation boundaries
@@ -32,13 +33,13 @@ iDempiere13/
 | `.m2/repository` | Dependency and artifact leakage between releases |
 | `.m2/settings.xml` | Accidental use of global Maven settings |
 | `.p2` | Sharing Eclipse provisioning state |
-| `workspace-13` | Mixing projects and IDE metadata with another iDempiere release |
+| `workspace-14` | Mixing projects and IDE metadata with another iDempiere release |
 | `sources/idempiere` | Mixing the upstream source tree with environment configuration |
 | `.idempiere-git.env` | Confusing official and fork remote roles |
 
 ## Created versus expected paths
 
-Activation creates `.local-bin`, `.m2/repository`, `.p2`, `sources`, and `workspace-13`. It also writes `.m2/settings.xml` only when that file does not exist.
+Activation creates `.local-share/man`, `.local-bin`, `.m2/repository`, `.p2`, `sources`, and `workspace-14`. It also writes `.m2/settings.xml` only when that file does not exist.
 
 The `eclipse/` path is expected but not installed. `sources/idempiere/` is populated only by `idempiere-clone` or a manual clone.
 

@@ -4,7 +4,7 @@
 
 ## Maven strategy
 
-iDempiere 13 uses `sources/idempiere/mvnw`. `mvn13` never delegates to a global Maven installation.
+iDempiere 14 uses `sources/idempiere/mvnw`. `mvn14` never delegates to a global Maven installation.
 
 The environment sets:
 
@@ -19,7 +19,7 @@ MAVEN_USER_SETTINGS=.m2/settings.xml
 ## First validation
 
 ```sh
-mvn13 validate
+mvn14 validate
 ```
 
 This is a useful early check before IDE import. The exact artifacts produced by `validate` depend on the cloned POM and are not guaranteed by `.envrc`.
@@ -27,22 +27,22 @@ This is a useful early check before IDE import. The exact artifacts produced by 
 ## Full verification build
 
 ```sh
-mvn13 verify
+mvn14 verify
 ```
 
 For a clean build:
 
 ```sh
-mvn13 clean verify
+mvn14 clean verify
 ```
 
-The first execution may download the Maven distribution selected by `maven-wrapper.properties` and project dependencies. The doctor expects Maven 3.9.10 for the reviewed `release-13`, but reports a warning rather than silently assuming the version if the upstream file changes.
+The first execution may download the Maven distribution selected by `maven-wrapper.properties` and project dependencies. The doctor expects Maven 3.9.10 for the reviewed `master`, but reports a warning rather than silently assuming the version if the upstream file changes.
 
 ## Isolation details
 
-`mvn13` passes Java, Maven user home, settings, and repository paths explicitly. It enables Java headless mode for the Maven process.
+`mvn14` passes Java, Maven user home, settings, and repository paths explicitly. It enables Java headless mode for the Maven process.
 
-`.envrc` normalizes `MAVEN_OPTS` on every load: it removes all existing copies of its managed `-Dmaven.repo.local=...` value, preserves unrelated options, and adds one managed copy.
+`.envrc` preserves inherited `MAVEN_OPTS` without adding options. `mvn14` passes settings and the local repository as quoted command arguments, including paths containing spaces.
 
 Verify after two reloads:
 
@@ -58,6 +58,6 @@ printf '%s\n' "$MAVEN_OPTS"
 - **`mvnw` not executable:** inspect the clone and permissions.
 - **Dependency download failure:** verify network, proxy, and repository access.
 - **Unexpected Maven version:** inspect `.mvn/wrapper/maven-wrapper.properties` in the clone.
-- **Global settings leaking:** use `mvn13`, not `mvn`.
+- **Global settings leaking:** use `mvn14`, not `mvn`.
 
 Continue with [Eclipse Setup](08-Eclipse-Setup).

@@ -15,18 +15,18 @@
 - [ ] `.envrc` revisado y autorizado.
 - [ ] `idempiere-doctor` sin fallos base.
 - [ ] `idempiere-clone` y `direnv reload` completados.
-- [ ] Rama `release-13`, modo Git correcto y remotos verificados.
+- [ ] Rama `master`, modo Git correcto y remotos verificados.
 - [ ] `.idempiere-git.env` sin seguimiento Git.
 
 ## Maven y Eclipse
 
 - [ ] `mvnw` existe y es ejecutable.
 - [ ] Maven user home y repositorio están en `.m2`.
-- [ ] `mvn13 validate` y `mvn13 verify` revisados.
+- [ ] `mvn14 validate` y `mvn14 verify` revisados.
 - [ ] Eclipse existe en `eclipse/eclipse` en Linux o `eclipse/Eclipse.app` en macOS.
-- [ ] Eclipse abre `workspace-13` con Java 17.
-- [ ] **Maven > User Settings** apunta a `iDempiere13/.m2/settings.xml`.
-- [ ] Eclipse muestra `iDempiere13/.m2/repository` como repositorio local.
+- [ ] Eclipse abre `workspace-14` con Java 17.
+- [ ] **Maven > User Settings** apunta a `iDempiere14/.m2/settings.xml`.
+- [ ] Eclipse muestra `iDempiere14/.m2/repository` como repositorio local.
 - [ ] Proyectos importados desde `sources/idempiere`.
 
 ## Contribución

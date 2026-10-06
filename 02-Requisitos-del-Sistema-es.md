@@ -9,7 +9,7 @@
 | Linux o macOS y shell compatible con Bash | Ejecutar `.envrc` y wrappers |
 | `direnv` | Activar y descargar el entorno al entrar/salir |
 | Git | Clonar y administrar las fuentes |
-| JDK 17 | Compilar y ejecutar herramientas de release 13 |
+| JDK 17 | Compilar y ejecutar herramientas de master |
 | Red | Clon, fetch, push, Maven Wrapper y dependencias |
 
 En Linux, Java se busca, en orden, en:
@@ -20,7 +20,7 @@ En Linux, Java se busca, en orden, en:
 /usr/lib/jvm/openjdk-17
 ```
 
-La activación falla si ninguna contiene `bin/java` ejecutable.
+La activación exige `bin/java` y `bin/javac` ejecutables y versión mayor 17 de `javac`. Puede configurar `IDEMPIERE_JAVA_HOME_OVERRIDE` (o `IDEMPIERE_JAVA_HOME`) antes de cargar el entorno.
 
 En macOS, el entorno resuelve JDK 17 mediante `/usr/libexec/java_home -v 17`. Use `/usr/libexec/java_home -V` para inspeccionar los JDK registrados.
 

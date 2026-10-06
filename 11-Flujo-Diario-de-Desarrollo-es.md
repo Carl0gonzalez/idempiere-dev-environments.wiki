@@ -3,7 +3,7 @@
 [English version](11-Daily-Development-Workflow)
 
 ```sh
-cd idempiere-dev-environments/iDempiere13
+cd idempiere-dev-environments/iDempiere14
 direnv allow
 idempiere-doctor
 idempiere-remotes
@@ -11,11 +11,11 @@ idempiere-remotes
 
 `direnv allow` sólo hace falta la primera vez o tras cambiar `.envrc`. Para abrir una shell en las fuentes use `idempiere-root`.
 
-Con `release-13` limpio, actualice con `idempiere-sync-upstream`; en modo fork también publica la base. Cree trabajo aislado con:
+Con `master` limpio, actualice con `idempiere-sync-upstream`; actualiza sólo la base local. Para publicarla use explícitamente `git -C sources/idempiere push origin master`. Cree trabajo aislado con:
 
 ```sh
 idempiere-new-feature mi-rama
-mvn13 verify
+mvn14 verify
 eclipse-start
 ```
 

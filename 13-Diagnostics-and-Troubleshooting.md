@@ -8,7 +8,7 @@
 idempiere-doctor
 ```
 
-The doctor checks local directories, Java 17, Git, declarative Git configuration, source clone, branch, remotes, Maven Wrapper, wrapper version, available POM metadata, Eclipse, P2, workspace, and conditional SSH connectivity.
+The doctor checks local directories, Java 17, Git, declarative Git configuration, source clone, branch, remotes, Maven Wrapper, wrapper version, available POM metadata, Eclipse, P2, workspace, and optional SSH connectivity with `--network`.
 
 ## Environment does not activate
 
@@ -45,7 +45,7 @@ git -C sources/idempiere status --short
 idempiere-remotes
 ```
 
-Use `release-13`, clean or stash local changes, and correct remotes before retrying. A fast-forward failure requires a deliberate manual resolution.
+Use `master`, clean or stash local changes, and correct remotes before retrying. A fast-forward failure requires a deliberate manual resolution.
 
 ## Maven Wrapper is missing
 
@@ -78,4 +78,4 @@ printf '%s\n' "$PATH"
 printf '%s\n' "$MAVEN_OPTS"
 ```
 
-The managed Maven repository option and environment paths should not multiply. If they do, inspect local modifications to `.envrc`.
+`MAVEN_OPTS` should remain unchanged, and environment paths should not multiply. If they do, inspect local modifications to `.envrc`.

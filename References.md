@@ -5,9 +5,9 @@
 ## Project sources
 
 - [iDempiere development environments repository](https://github.com/Carl0gonzalez/idempiere-dev-environments)
-- [iDempiere 13 `.envrc`](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere13/.envrc)
-- [iDempiere 13 README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere13/README.md)
-- [Spanish iDempiere 13 README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere13/README.es.md)
+- [iDempiere 14 `.envrc`](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/.envrc)
+- [iDempiere 14 README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/README.md)
+- [Spanish iDempiere 14 README](https://github.com/Carl0gonzalez/idempiere-dev-environments/blob/main/iDempiere14/README.es.md)
 
 ## Official iDempiere resources
 
@@ -17,3 +17,6 @@
 - [Software Developer's Guide](https://wiki.idempiere.org/en/Software_Developer%27s_Guide)
 
 The older Wiki workspace tutorial is marked as deprecated and points readers to the current Docusaurus documentation. This Wiki follows the official documentation's goal-oriented structure while keeping every environment-specific statement grounded in the local `.envrc`.
+
+- [master parent POM](https://github.com/idempiere/idempiere/blob/master/org.idempiere.parent/pom.xml)
+- [master Maven Wrapper properties](https://github.com/idempiere/idempiere/blob/master/.mvn/wrapper/maven-wrapper.properties)
